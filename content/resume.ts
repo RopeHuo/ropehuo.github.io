@@ -30,19 +30,26 @@ export const resumeContent: ResumeContent = {
   skillGroups: [
     {
       label: 'AI 应用',
-      items: ['LLM 接口接入', 'Agent Skill', 'MCP', 'Prompt 工程', 'AIGC 生图 / 视频'],
+      items: ['LLM 接口接入', 'Agent Skills', 'MCP Server', 'Prompt 工程', 'AIGC 生图 / 视频'],
     },
     {
       label: '前端',
-      items: ['TypeScript', 'JavaScript', 'React', 'Vue', 'NuxtJS'],
+      items: ['TypeScript', 'JavaScript', 'React', 'Vue', 'NuxtJS', 'Pinia / Vuex / Redux'],
     },
     {
       label: '全栈',
-      items: ['Node.js', 'EggJS', '接口设计', '数据链路', '部署 / 灰度'],
+      items: [
+        'Node.js',
+        'EggJS',
+        'Express / Koa',
+        '接口设计',
+        'MySQL / MongoDB / Redis',
+        '部署',
+      ],
     },
     {
       label: '多端',
-      items: ['微信小程序', 'uni-app', 'Taro', 'Electron', '企业微信 JS-SDK'],
+      items: ['微信小程序', 'uni-app', 'Taro', 'Electron', '鸿蒙适配', '企业微信 JS-SDK'],
     },
     {
       label: '工程化与测试',
@@ -59,11 +66,11 @@ export const resumeContent: ResumeContent = {
       role: '软件工程师',
       period: '2022 — 至今',
       points: [
-        '负责多条零售业务线的 B/C 端研发，覆盖 Web、小程序与 App 多端。',
-        '参与 AI 开发助手、AI 生图与 Agent 物料能力建设，把 AI 接进建品、客服与对话等既有业务流程。',
-        '主导通用测试智能体的 Agent Skill + MCP Server 搭建，支持页面盲探与按源码生成 Playwright 用例；参与企业微信 AIGC 专项。',
-        '推动前后端分离、系统融合、CDN 化、骨架屏与灰度发布体系；用 Node / EggJS 承接服务端业务、接口与数据链路。',
-        '负责网关管理平台、反爬治理、监控与埋点 SDK 接入；也做自研 VSCode 插件、UI 框架与多页面脚手架，沉淀可复用的工程方案。',
+        '负责多条零售与本地生活业务线的 B/C 端研发，覆盖 Web、小程序与 App 多端。',
+        '负责开放平台 AI 开发助手的会话与卡片渲染层；参与 AI 生图与 Agent 物料能力建设，把 AI 接进建品、客服与对话等业务流程。',
+        '负责通用测试智能体的 Agent Skills + MCP Server 搭建，支持页面盲探与按源码生成 Playwright 用例；负责企业微信 AIGC 专项。',
+        '推动前后端分离、系统融合、CDN 化、骨架屏、灰度发布、小程序 SaaS 化与鸿蒙适配；用 Node / EggJS 承接服务端业务、接口与数据链路。',
+        '负责网关管理平台、反爬治理、监控与埋点 SDK 接入；也做自研 VSCode 插件、UI 组件库与多页面脚手架，沉淀可复用的工程方案。',
       ],
     },
     {

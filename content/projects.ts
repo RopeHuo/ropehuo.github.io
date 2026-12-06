@@ -37,7 +37,7 @@ export const projectsContent: ProjectsContent = {
     {
       slug: 'qa-agent',
       title: '全平台通用测试智能体',
-      role: '主导',
+      role: '负责人',
       period: '2026',
       category: 'ai',
       postSlug: 'qa-agent-skill-mcp',
@@ -90,7 +90,7 @@ export const projectsContent: ProjectsContent = {
             { label: '形态', value: 'Agent Skill + MCP' },
             { label: '执行', value: 'Playwright' },
             { label: '模式', value: '生成 / 盲探 / 对照' },
-            { label: '角色', value: '主导' },
+            { label: '角色', value: '负责人' },
           ],
         },
         light: {
@@ -172,7 +172,7 @@ export const projectsContent: ProjectsContent = {
     {
       slug: 'wecom-aigc',
       title: '企业微信 AIGC',
-      role: '核心开发',
+      role: '负责人',
       period: '2025 — 2026',
       category: 'ai',
       featured: true,
@@ -224,7 +224,7 @@ export const projectsContent: ProjectsContent = {
             { label: '形态', value: '企微内 AIGC 工具' },
             { label: '场景', value: '海报 / 视频 / 图文 / 菜谱' },
             { label: '关键', value: '任务模型 / JS-SDK' },
-            { label: '角色', value: '核心开发' },
+            { label: '角色', value: '负责人' },
           ],
         },
         light: {
@@ -239,7 +239,7 @@ export const projectsContent: ProjectsContent = {
     {
       slug: 'mini-program-saas',
       title: '小程序 SaaS 化',
-      role: '核心共建',
+      role: '负责人',
       period: '2025',
       category: 'multi',
       postSlug: 'mini-program-saas',
@@ -291,7 +291,7 @@ export const projectsContent: ProjectsContent = {
             { label: '形态', value: '小程序 SaaS 底座' },
             { label: '拆分', value: 'Shell / Coding' },
             { label: '关键', value: 'AppId 配置驱动' },
-            { label: '角色', value: '核心共建' },
+            { label: '角色', value: '负责人' },
           ],
         },
         light: {
@@ -306,7 +306,7 @@ export const projectsContent: ProjectsContent = {
     {
       slug: 'merchant-portal-micro-frontend',
       title: '商家后台微前端 Portal',
-      role: '核心开发',
+      role: '负责人',
       period: '2025',
       category: 'arch',
       postSlug: 'merchant-portal-micro-frontend',
@@ -358,7 +358,7 @@ export const projectsContent: ProjectsContent = {
             { label: '形态', value: '微前端 Portal' },
             { label: '加载', value: 'micro-app / iframe' },
             { label: '关键', value: '主子通信 / 配置菜单' },
-            { label: '角色', value: '核心开发' },
+            { label: '角色', value: '负责人' },
           ],
         },
         light: {
