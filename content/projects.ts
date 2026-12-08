@@ -36,20 +36,20 @@ export const projectsContent: ProjectsContent = {
   items: [
     {
       slug: 'qa-agent',
-      title: '全平台通用测试智能体',
+      title: '通用测试智能体',
       role: '负责人',
       period: '2026',
       category: 'ai',
       postSlug: 'qa-agent-skill-mcp',
       featured: true,
       summary:
-        '面向研发自测的 QA Agent，以 Agent Skill + MCP Server 的形态接入多类 AI 编码宿主。',
+        '面向研发自测的 QA Agent，以 Agent Skills + MCP Server 的形态接入多类 AI 编码宿主。',
       highlights: [
         '重 Skill、轻 MCP：测试判断留在 Skill 层交给模型，MCP 只保留点击、填表、截图、跑 spec 等机械动作。',
         '稳定骨架 + 能力插件：骨架只声明少量挂载点，红线、外部上下文、报告归档等能力各自独立，新增能力骨架零改动。',
         '按源码生成可回归用例、页面盲探、新老页面对照，建会话前自动判定模式。',
       ],
-      stack: ['Agent Skill', 'MCP', 'TypeScript', 'Playwright'],
+      stack: ['Agent Skills', 'MCP Server', 'TypeScript', 'Playwright'],
       detail: {
         ends: {
           left: {
@@ -87,7 +87,7 @@ export const projectsContent: ProjectsContent = {
             '输出可回归的 spec、截图和报告，测试结果能回到研发流程。',
           ],
           evidence: [
-            { label: '形态', value: 'Agent Skill + MCP' },
+            { label: '形态', value: 'Agent Skills + MCP Server' },
             { label: '执行', value: 'Playwright' },
             { label: '模式', value: '生成 / 盲探 / 对照' },
             { label: '角色', value: '负责人' },
@@ -108,13 +108,13 @@ export const projectsContent: ProjectsContent = {
       role: '核心开发',
       period: '2026',
       category: 'ai',
-      featured: true,
+      featured: false,
       summary:
         '面向开发者的对话式助手，覆盖提问、方案确认、生成代码到提交工单的完整链路。',
       highlights: [
         '按卡片类型动态挂载异步组件，打通方案选择、代码生成、任务进度与工单等卡片。',
         '长任务状态机：生成锁定、失败与停止等分支统一处理，刷新页面后卡片状态可恢复。',
-        '扩展聊天组件库，补充卡片字段与工单 pause 能力，串起「普通消息 → 方案 / 工单 → 普通消息」闭环。',
+        '扩展聊天组件库，补充卡片字段与工单暂停 / 恢复能力，让普通消息、方案和工单可以来回切换。',
       ],
       stack: ['React', 'AI Chat', '流式输出', '状态机'],
       detail: {
@@ -142,7 +142,7 @@ export const projectsContent: ProjectsContent = {
             },
             {
               title: '消息与工单互相转换',
-              body: '普通消息 → 方案 / 工单 → 普通消息，形成可继续的闭环，而不是一次性回答。',
+              body: '普通消息、方案和工单可以来回切换，对话可以继续，而不是一次性回答。',
             },
           ],
         },
@@ -175,7 +175,7 @@ export const projectsContent: ProjectsContent = {
       role: '负责人',
       period: '2025 — 2026',
       category: 'ai',
-      featured: true,
+      featured: false,
       summary:
         '面向门店与业务人员的企业微信 AIGC 工具，生成海报、视频、图文、菜谱与节日营销物料。',
       highlights: [
@@ -218,7 +218,7 @@ export const projectsContent: ProjectsContent = {
           points: [
             '新增场景只需要维护三处：常量、结果适配器、预览页。',
             '企微宿主差异被收在 SDK 封装里，业务页面不用重复处理。',
-            '生成、预览、二次生成、导出形成闭环，业务人员能自己完成物料。',
+            '生成、预览、二次生成、导出都在同一个任务里完成，业务人员能自己做完物料。',
           ],
           evidence: [
             { label: '形态', value: '企微内 AIGC 工具' },
@@ -243,8 +243,9 @@ export const projectsContent: ProjectsContent = {
       period: '2025',
       category: 'multi',
       postSlug: 'mini-program-saas',
+      featured: true,
       summary:
-        '部门小程序 SaaS 工程底座，一套代码按 AppId 装配页面、组件与分包，支撑多个小程序。',
+        '小程序 SaaS 工程底座：Shell / Coding 拆分，Node 构建脚本按 AppId 装配页面、组件与分包。',
       highlights: [
         'Shell / Coding 拆分：Shell 负责拉配置、构建与部署，Coding 只承载页面与组件，Vue / React 各一套。',
         '按 AppId 声明页面、组件、分包与 tabBar，Shell 据此生成路由与分包。',
@@ -298,7 +299,7 @@ export const projectsContent: ProjectsContent = {
           intro: '它点亮的是「多小程序并行」：新实例不再从复制粘贴开始。',
           points: [
             '把差异放进配置，把共性留在 Coding。',
-            '让部门可以同时维护多个小程序，而不把成本线性放大。',
+            '让团队可以同时维护多个小程序，而不把成本线性放大。',
           ],
         },
       },
@@ -310,6 +311,7 @@ export const projectsContent: ProjectsContent = {
       period: '2025',
       category: 'arch',
       postSlug: 'merchant-portal-micro-frontend',
+      featured: true,
       summary:
         '商家后台的微前端主应用，一个 Portal 按配置承载多个业务子应用，主子分仓、独立发布。',
       highlights: [
@@ -380,7 +382,7 @@ export const projectsContent: ProjectsContent = {
       highlights: [
         '基于 uni-app 用一套代码产出小程序与 App，负责移动端的架构设计和页面开发。',
         'Web 端基于 Vue + Cube UI，活动页用 Vue + Vant 单独搭建，用 ECharts 完成多个数据图表页面。',
-        '项目后期升任前端组长，负责小组支撑、项目资料与技术规范沉淀。',
+        '项目后期升任前端组长，负责小组支撑，整理项目资料与技术规范。',
       ],
       stack: ['uni-app', 'Vue', 'ECharts', '小程序'],
       detail: {
@@ -408,7 +410,7 @@ export const projectsContent: ProjectsContent = {
             },
             {
               title: '组长与规范',
-              body: '项目后期升任前端组长，负责小组支撑、项目资料和技术规范沉淀。',
+              body: '项目后期升任前端组长，负责小组支撑，整理项目资料与技术规范。',
             },
           ],
         },
@@ -417,7 +419,7 @@ export const projectsContent: ProjectsContent = {
           points: [
             '小程序与 App 共用一套移动端代码，减少重复开发。',
             'Web、活动页、图表按场景选型，不被单一技术栈绑住。',
-            '团队规范和资料沉淀下来，项目结束后仍然可复用。',
+            '团队规范和资料留了下来，项目结束后仍然可复用。',
           ],
           evidence: [
             { label: '形态', value: '多端积分商城' },
